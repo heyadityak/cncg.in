@@ -82,11 +82,11 @@
         "description": "Cloud Native Computing Group Mumbai brings together developers, architects, and IT professionals to explore Kubernetes, microservices, and cloud-native patterns in the Mumbai tech ecosystem.",
         "ocGroupUrl": "https://ocgroups.dev/cncf/group/k33mmvw",
         "latestEvent": {
-          "name": "Cloud Native Mumbai Virtual Meetup: Saturday Morning Coffee",
-          "eventUrl": "https://ocgroups.dev/cncf/group/k33mmvw/event/482ucxn",
-          "startsAt": "2026-11-28T05:30:00.000Z",
-          "syncedAt": "2026-11-22T16:19:13.793Z",
-          "endsAt": "2026-11-28T07:00:00.000Z"
+          "name": "CNCF Mumbai Meetup + Observability Hackathon",
+          "eventUrl": "https://ocgroups.dev/cncf/group/k33mmvw/event/sb2kb7h",
+          "startsAt": "2026-12-19T02:00:00.000Z",
+          "syncedAt": "2026-11-28T15:06:46.142Z",
+          "endsAt": "2026-12-19T11:00:00.000Z"
         },
         "iconUrl": "/group-icons/mumbai.jpeg",
         "iconSourceUrl": "https://ocgroups.dev/images/49025c4a11d38968da5f5208823f68bcebd1d7133f24a472421ad2d5009d1329.jpeg",
