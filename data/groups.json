@@ -256,14 +256,11 @@
         "description": "CNCF Ahmedabad (Cloud Native Ahmedabad / CNCG Ahmedabad) is Gujarat's premier Cloud Native Community Group, hosting talks and workshops on Kubernetes, Prometheus, and the broader CNCF ecosystem for developers in Ahmedabad.",
         "ocGroupUrl": "https://ocgroups.dev/cncf/group/pfcyuzd",
         "latestEvent": {
-          "name": "Cloud Native AI Night: Pre-KCD Gujarat Meetup",
-          "eventUrl": "https://ocgroups.dev/cncf/group/pfcyuzd/event/23e3r4c",
-          "startsAt": "2026-09-18T14:00:00.000Z",
-          "syncedAt": "2026-09-18T10:40:31.627Z",
-          "endsAt": "2026-09-18T17:30:00.000Z",
-          "timezone": "Asia/Kolkata",
-          "kind": "in-person",
-          "venueCity": "Ahmedabad"
+          "name": "CNCF Ahmedabad Meetup #15",
+          "eventUrl": "https://ocgroups.dev/cncf/group/pfcyuzd/event/42mrpkd",
+          "startsAt": "2026-12-05T04:30:00.000Z",
+          "syncedAt": "2026-12-03T06:20:35.403Z",
+          "endsAt": "2026-12-05T07:30:00.000Z"
         },
         "iconUrl": "/group-icons/ahmedabad.png",
         "iconSourceUrl": "https://ocgroups.dev/images/275447edceb57c53d8b1f5335ffb323237047fd0172115eb020ef304eb1aae46.png",
