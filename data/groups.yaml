@@ -122,9 +122,9 @@
       latestEvent:
         name: "Cloud Native & Beyond"
         eventUrl: "https://ocgroups.dev/cncf/group/8795kew/event/5s5d9tk"
-        startsAt: "2026-12-20T06:30:00.000Z"
-        syncedAt: "2026-12-17T12:27:13.718Z"
-        endsAt: "2026-12-20T09:30:00.000Z"
+        startsAt: "2026-12-20T05:30:00.000Z"
+        syncedAt: "2026-12-19T16:34:51.377Z"
+        endsAt: "2026-12-20T08:30:00.000Z"
       iconUrl: "/group-icons/nagpur.jpeg"
       iconSourceUrl: "https://ocgroups.dev/images/0aa018c978592a4a9d07ed780e7aed0d523580e9e3b4a1c264616529884cc6a2.jpeg"
       twitterUrl: "https://x.com/cncfnagpur"
